@@ -1,0 +1,71 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Environnement virtuel ===
+venv/
+venv311/
+.env/
+env/
+.venv/
+.venv311/
+ENV/
+
+# === Fichiers de configuration d’environnement ===
+*.env
+*.env.local
+.env.*
+
+# === Logs et caches ===
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.cache
+*.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# === IDE / Éditeurs ===
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# === Jupyter / Notebooks ===
+.ipynb_checkpoints/
+jupyter_notebook_config.py
+
+# === Build / Distribution ===
+build/
+dist/
+*.egg-info/
+.eggs/
+MANIFEST
+pip-wheel-metadata/
+
+# === Données / Temp ===
+*.sqlite3
+data/
+datasets/
+tmp/
+outputs/
+uploads/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Autres fichiers sensibles ===
+secrets.json
+config.json
+credentials.json
